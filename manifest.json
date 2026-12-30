@@ -1,0 +1,62 @@
+{
+  "name": "DoseCue — Smart Pillbox",
+  "short_name": "DoseCue",
+  "description": "Smart pillbox companion for guided medication reminders, double-dose prevention, family alerts, and weekly adherence reports.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F5F7FA",
+  "theme_color": "#0D9488",
+  "categories": ["health", "medical", "lifestyle"],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Doses",
+      "short_name": "Today",
+      "description": "View today's pillbox schedule and confirm doses",
+      "url": "./index.html#today",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Medication Schedule",
+      "short_name": "Schedule",
+      "description": "Add or edit medication times and compartments",
+      "url": "./index.html#schedule",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Weekly Report",
+      "short_name": "Reports",
+      "description": "View or print weekly adherence report",
+      "url": "./index.html#reports",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

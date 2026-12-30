@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#042F2E" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <!-- Pillbox silhouette -->
+    <rect x="96" y="138" width="320" height="236" rx="44" fill="#FFFFFF"/>
+    <!-- Inner compartment divider row -->
+    <rect x="128" y="218" width="76" height="118" rx="18" fill="#E6FFFA" stroke="#99F6E4" stroke-width="4"/>
+    <rect x="218" y="218" width="76" height="118" rx="18" fill="#0D9488"/>
+    <rect x="308" y="218" width="76" height="118" rx="18" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="4"/>
+    <!-- Top display bar -->
+    <rect x="128" y="164" width="166" height="34" rx="12" fill="#0F172A"/>
+    <circle cx="328" cy="181" r="10" fill="#10B981"/>
+    <circle cx="364" cy="181" r="10" fill="#F59E0B"/>
+    <!-- Checkmark on active glowing compartment -->
+    <path d="M238 278 L252 292 L276 262" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Subtle pill LED dots on other compartments -->
+    <circle cx="166" cy="242" r="7" fill="#0D9488"/>
+    <circle cx="346" cy="242" r="7" fill="#64748B"/>
+    <!-- Display pulse bar -->
+    <rect x="148" y="177" width="84" height="8" rx="4" fill="#2DD4BF"/>
+  </g>
+</svg>
